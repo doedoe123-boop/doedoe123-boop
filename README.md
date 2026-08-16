@@ -1,80 +1,51 @@
-# 👋 Hi, I'm Nelson
+# Hi, I'm Nelson Asumbrado
 
-**Backend-focused Full Stack Engineer** building scalable, production-grade web applications with a strong emphasis on system reliability, clean architecture, and secure backend design.
+**Backend-Focused Full-Stack Engineer | Team Lead**
 
----
+I build and maintain production APIs, enterprise applications, and cloud infrastructure. My core focus is backend architecture with Laravel, relational databases, Linux, and reliable delivery—while remaining comfortable working across React, Vue.js, and Next.js frontends.
 
-## 🚀 What I Do
+Currently a **Full-Stack Developer / Team Lead at Trustera Solutions Inc.**, continuing to lead backend delivery and production stability for an enterprise e-invoicing platform after the organizational transition from i-Cube Digital Solutions.
 
-- Design and build **scalable backend systems** for real-world applications  
-- Develop **RESTful APIs** with complex business logic and data workflows  
-- Deploy and maintain applications in **cloud and Linux environments**  
-- Focus on **performance, security, and long-term maintainability**  
+## What I Work On
 
----
+- Backend architecture and secure REST API design
+- Complex business workflows, validation, and financial data processing
+- Relational database design, query optimization, and data integrity
+- Linux server administration, NGINX, Docker, and CI/CD
+- Code reviews, engineering standards, and junior developer mentorship
 
-## 🧠 Engineering Focus
+## Core Stack
 
-- API-first architecture & service-layer design  
-- Clean, maintainable, and testable code  
-- Secure application development & data integrity  
-- CI/CD pipelines and automated deployments  
-- Continuous learning in **DevOps and system design**  
+| Area | Technologies |
+| --- | --- |
+| Backend | PHP, Laravel, REST APIs, Python, FastAPI, Node.js |
+| Frontend | JavaScript, TypeScript, React, Next.js, Vue.js, Inertia.js |
+| Data | MySQL, MariaDB, PostgreSQL |
+| Infrastructure | Linux, NGINX, AWS, DigitalOcean, Docker, Cloudflare |
+| Delivery & Tools | GitHub Actions, CI/CD, Git, Bitbucket, Postman |
 
----
+## Selected Work
 
-## 🛠 Tech Stack
+### Enterprise E-Invoicing Platform
 
-### Core
-- PHP (Laravel)  
-- JavaScript / TypeScript  
-- React, Vue.js  
-- Tailwind CSS  
+Backend Lead for a multi-company financial platform covering invoice processing, validation, approvals, payments, reporting, audit trails, and regulatory workflows. I lead backend architecture, API development, engineering standards, and production reliability.
 
-### Backend & Data
-- REST APIs  
-- MySQL, PostgreSQL, MongoDB  
-- Authentication (JWT, session-based)  
+### [NegosyoHub](https://www.negosyohub.org/)
 
-### DevOps & Infrastructure
-- AWS, DigitalOcean, Vercel  
-- Docker  
-- NGINX / Apache  
-- CI/CD (Jenkins, pipelines)  
+A production business platform supporting digital operations and services. I contributed to backend APIs, frontend integration, deployment, and Linux server configuration.
 
-### Tools
-- Git, GitHub, Bitbucket  
-- Postman  
-- Jira, Trello, Confluence  
-- Figma  
+### [DisasterPH](https://github.com/doedoe123-boop/DisasterPH)
 
----
+A Philippine disaster information project that aggregates public alert sources and exposes structured data for downstream applications.
 
-## 💼 Real-World Experience
+### [Ask Your Crush](https://github.com/doedoe123-boop/ask-your-crush)
 
-Most of my work involves **client-based and production systems**, including:
+A Next.js and Supabase web application with invitation links, email confirmation, and production deployment.
 
-- **E-Invoicing System**  
-  Multi-company financial platform with complex computation, validation, and compliance workflows  
+## Connect
 
-- **Business Management Platform (NegosyoHub)**  
-  Production web platform used for operations, compliance, and digital services  
+- [Portfolio](https://nelson-dev.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/nelson-asumbrado-3049a2243)
+- [Email](mailto:asum.nelson@gmail.com)
 
-- Task Tracking Systems  
-- School Management Systems  
-- Booking Applications  
-
-> ⚠️ Source code is private due to client confidentiality, but systems are actively used in production.
-
----
-
-## 🌐 Portfolio & Contact
-
-- 🌍 Portfolio: https://nelson-dev.vercel.app/  
-- 💼 LinkedIn: https://www.linkedin.com/in/nelson-asumbrado/  
-
----
-
-## ⚡ Quick Note
-
-I enjoy working on systems that require **real-world problem solving**, not just UI — especially backend-heavy applications involving data processing, performance, and reliability.
+Open to remote opportunities where I can contribute to backend-heavy products, production systems, and engineering teams.
